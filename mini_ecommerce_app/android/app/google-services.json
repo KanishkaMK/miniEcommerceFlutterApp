@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "845228746090",
+    "project_id": "mini-ecommerce-app2",
+    "storage_bucket": "mini-ecommerce-app2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:845228746090:android:3ff3d6daa0e98b26bc7113",
+        "android_client_info": {
+          "package_name": "com.example.mini_ecommerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC56WzmiaNQ74PDN3E1RcpGWZof_lPod80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
